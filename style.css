@@ -1,0 +1,368 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap");
+:root {
+  --cream: #f8f1e7;
+  --paper: #fffaf2;
+  --ink: #343126;
+  --muted: #817866;
+  --green: #465343;
+  --gold: #b18b51;
+  --line: #ded2bd;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "DM Sans", Arial, sans-serif;
+}
+.shell {
+  max-width: 1440px;
+  margin: auto;
+  background: var(--paper);
+  overflow: hidden;
+}
+header {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+}
+.brand {
+  font:
+    600 25px "Cormorant Garamond",
+    serif;
+  color: var(--green);
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+nav {
+  display: flex;
+  gap: 28px;
+}
+nav a {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.hero {
+  min-height: 690px;
+  padding: 70px 20px 35px;
+  text-align: center;
+  color: #fff9ef;
+  background:
+    linear-gradient(#202b22aa, #202b22bb),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85")
+      center/cover;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.ornament {
+  color: #d8bd88;
+  font-size: 24px;
+  letter-spacing: 5px;
+}
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: var(--gold);
+}
+.hero .eyebrow {
+  color: #e7d5b4;
+  margin: 28px 0 12px;
+}
+.invite {
+  font:
+    italic 20px "Cormorant Garamond",
+    serif;
+}
+.hero h1 {
+  font:
+    400 clamp(52px, 9vw, 105px)/0.95 "Cormorant Garamond",
+    serif;
+  margin: 28px 0 18px;
+  display: flex;
+  flex-direction: column;
+}
+.hero h1 i {
+  font-size: 0.5em;
+  color: #e2c18a;
+  margin: 8px;
+}
+.rule {
+  width: 180px;
+  border-top: 1px solid #ddc99f;
+  padding-top: 0;
+  color: #e2c18a;
+  font-size: 20px;
+}
+.date {
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin: 24px 0 8px;
+}
+.venue {
+  font:
+    italic 18px "Cormorant Garamond",
+    serif;
+  color: #eee0cb;
+}
+.button {
+  display: inline-block;
+  border: 0;
+  background: var(--green);
+  color: #fffaf2;
+  padding: 15px 27px;
+  font:
+    600 10px "DM Sans",
+    sans-serif;
+  letter-spacing: 2px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover {
+  background: #65745d;
+}
+.light {
+  background: #f8f1e7;
+  color: #384334;
+}
+.scroll {
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 55px;
+}
+.section {
+  text-align: center;
+  padding: 90px 7%;
+}
+.section h2,
+footer h2 {
+  font:
+    500 clamp(34px, 5vw, 51px) "Cormorant Garamond",
+    serif;
+  color: var(--green);
+  margin: 10px 0 20px;
+}
+.intro {
+  max-width: 850px;
+  margin: auto;
+}
+.flower {
+  font-size: 34px;
+  color: var(--gold);
+  margin: 22px;
+}
+.intro > p:not(.eyebrow),
+.lead {
+  max-width: 590px;
+  margin: 0 auto;
+  color: var(--muted);
+  font:
+    17px/1.8 "Cormorant Garamond",
+    serif;
+}
+.intro em {
+  display: block;
+  font:
+    italic 18px "Cormorant Garamond",
+    serif;
+  color: var(--gold);
+  margin: 30px 0 8px;
+}
+.names {
+  font:
+    500 25px "Cormorant Garamond",
+    serif;
+  color: var(--green);
+}
+.names span {
+  color: var(--gold);
+  padding: 0 8px;
+}
+.countdown {
+  background: #f0e8da;
+}
+.clock {
+  display: flex;
+  justify-content: center;
+  gap: clamp(12px, 4vw, 45px);
+  margin: 38px auto 15px;
+}
+.clock div {
+  min-width: 65px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.clock b {
+  font:
+    500 clamp(34px, 6vw, 55px) "Cormorant Garamond",
+    serif;
+  color: var(--green);
+}
+.clock small,
+/* .hint {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--muted);
+} */
+.events {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 1050px;
+  margin: 48px auto 0;
+}
+.events article {
+  padding: 32px 22px;
+  border: 1px solid var(--line);
+  background: #fffdf8;
+}
+.events .featured {
+  background: #eef0e8;
+  border-color: #aeb7a5;
+  transform: translateY(-10px);
+}
+.symbol {
+  font-size: 30px;
+  color: var(--gold);
+}
+.events article small {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--gold);
+}
+.events h3 {
+  font:
+    500 32px "Cormorant Garamond",
+    serif;
+  color: var(--green);
+  margin: 8px;
+}
+.events article p,
+.events article b {
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.events article b {
+  color: var(--ink);
+}
+.quote {
+  text-align: center;
+  padding: 65px 20px;
+  background: var(--green);
+  color: #f8f1e7;
+}
+.quote div {
+  font:
+    70px "Cormorant Garamond",
+    serif;
+  color: #d8bd88;
+  height: 45px;
+}
+.quote p {
+  font:
+    italic 27px/1.4 "Cormorant Garamond",
+    serif;
+}
+.quote small {
+  font-size: 10px;
+  color: #d9c9a9;
+}
+form {
+  max-width: 430px;
+  margin: 35px auto 0;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+form label {
+  font-size: 11px;
+  color: var(--muted);
+  margin: 13px 0 7px;
+}
+input,
+select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--line);
+  background: #fffdf8;
+  color: var(--ink);
+  font:
+    14px "DM Sans",
+    sans-serif;
+}
+form .button {
+  margin-top: 22px;
+}
+#formMessage {
+  text-align: center;
+  color: var(--green);
+  font-size: 12px;
+}
+footer {
+  text-align: center;
+  padding: 55px 20px;
+  background: #eee6d8;
+}
+footer p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+footer h2 {
+  font-size: 32px;
+  margin: 8px;
+}
+footer small {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--gold);
+}
+@media (max-width: 700px) {
+  header {
+    padding: 0 5%;
+    height: 60px;
+  }
+  nav {
+    gap: 13px;
+  }
+  nav a {
+    font-size: 9px;
+    letter-spacing: 0.8px;
+  }
+  .hero {
+    min-height: 620px;
+  }
+  .section {
+    padding: 70px 6%;
+  }
+  .events {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+  .events .featured {
+    transform: none;
+  }
+  .clock {
+    gap: 10px;
+  }
+  .clock div {
+    min-width: 58px;
+  }
+  .clock b {
+    font-size: 38px;
+  }
+}
